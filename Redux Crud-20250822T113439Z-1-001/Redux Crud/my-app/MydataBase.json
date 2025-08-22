@@ -1,0 +1,36 @@
+{
+  "Mydata": [
+    {
+      "id": 1702636497029,
+      "mobile": "05465",
+      "email": "WETWT",
+      "address": "WETWETW",
+      "createdDate": 1702636497029,
+      "updatedDate": 0
+    },
+    {
+      "id": 1702636968805,
+      "mobile": "12345",
+      "email": "mani@gmail.com",
+      "address": "Hyderabad",
+      "createdDate": 1702636968805,
+      "updatedDate": 0
+    },
+    {
+      "id": 1702637359121,
+      "mobile": "123456",
+      "email": "mani@gmail.com",
+      "address": "Hyderabad",
+      "createdDate": 1702637359121,
+      "updatedDate": 0
+    },
+    {
+      "id": 1702637559657,
+      "mobile": "5462133",
+      "email": "mani@gmail.com",
+      "address": "trhhh",
+      "createdDate": 1702637559657,
+      "updatedDate": 0
+    }
+  ]
+}
